@@ -1,0 +1,40 @@
+.recipe-card {
+  background-color: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+.recipe-card:hover{
+  transform: translateY(-8px);
+}
+.recipe-card img{
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+.recipe-content{
+  padding: 20px;
+}
+.recipe-card h3{
+  color: #8B5E3C;
+  padding: 15px 20px 10px;
+  margin-bottom: 12px;
+}
+.recipe-card p{
+  color: #666;
+  padding: 0px 20px 20px;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+.recipe-content button{
+  padding: 10px 20px;
+  border: none;
+  background-color: #f48fb1;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.recipe-content button:hover{
+  background-color: #ec6f9d;
+}

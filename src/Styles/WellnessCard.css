@@ -1,0 +1,21 @@
+.wellness-card{
+  background-color: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.wellness-card:hover{
+  transform: translateY(-5px);
+}
+
+.wellness-card h3{
+  color: #f48fb1;
+  margin-bottom: 15px;
+}
+
+.wellness-card p{
+  color: #666;
+  line-height: 1.7;
+}

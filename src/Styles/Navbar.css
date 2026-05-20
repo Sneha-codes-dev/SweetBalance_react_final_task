@@ -1,0 +1,77 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background-color: aliceblue;
+  box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.logo {
+  color: #885c3a;
+  font-size: 26px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.logo-section{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-img{
+  width: 55px;
+  height: 55px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+.nav-links {
+  display: flex;
+  gap: 25px;
+}
+.nav-links a{
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  position: relative;
+  transition: 0.3s;
+}
+.nav-links a:hover{
+  color: #f7bfb8;
+}
+
+.nav-links a.active{
+  color: #F8AFA6;
+}
+.menu-icon{
+  display: none;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 768px){
+
+  .menu-icon{
+    display: block;
+  }
+
+  .nav-links{
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 80px;
+    right: 20px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+    gap: 15px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+  }
+
+  .nav-links.active{
+    display: flex;
+  }
+
+}
